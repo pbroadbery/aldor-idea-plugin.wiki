@@ -1,4 +1,4 @@
-# Aldor/Axiom intellij idea plugin
+# Aldor/Spad intellij idea plugin
 
 See the README file for some information.
 
