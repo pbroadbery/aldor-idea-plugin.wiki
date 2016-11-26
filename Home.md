@@ -1,5 +1,9 @@
 # Aldor/Axiom intellij idea plugin
 
+See the README file for some information.
+
+Should run with intellij 2016.2 or later; Ligature support in 2016.3 makes things look very nice. 
+
 ## Plans
 
 ### Version 1
