@@ -2,7 +2,16 @@
 
 See the README file for some information.
 
-Should run with intellij 2016.2 or later; Ligature support in 2016.3 makes things look very nice. 
+Use Intellij 2016.3.
+
+## Getting started
+
+Best way to get started is to set up an Aldor or Fricas github clone.  
+Fricas will need no further configuration, simply create an intellij project in this directory or the parent, and add an aldor module.
+
+For Aldor, create an intellij project in the parent directory...
+
+
 
 ## Plans
 
