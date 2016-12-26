@@ -2,7 +2,7 @@
 
 See the README file for some information.
 
-Use Intellij 2016.3.
+Use Intellij 2016.3 or later.
 
 ## Getting started
 
